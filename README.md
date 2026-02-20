@@ -59,6 +59,5 @@ grid-modernization-dss/
 | Cost-Effectiveness | Benefit-cost ratio, payback period | 20% |
 | Regulatory Alignment | Alignment with state/federal mandates | 10% |
 
-## License
 
-This project is released under the MIT License.
+
